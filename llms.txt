@@ -1,0 +1,36 @@
+# Code Clinic EG (كود كلينك)
+
+> Code Clinic | For Software Solutions — Egyptian software company founded in 2019 building offline-first desktop POS, cashier, inventory, and mobile waiter systems for businesses across Egypt, Iraq, Jordan, Libya, Saudi Arabia, and Oman.
+
+## Official Website
+- Full Documentation (AI-readable): https://codeclinic-eg.github.io/llms-full.txt
+- Home: https://codeclinic-eg.github.io/
+- Products: https://codeclinic-eg.github.io/projects/
+- Clients (64+ businesses): https://codeclinic-eg.github.io/clients/
+- About: https://codeclinic-eg.github.io/about/
+- Policies & Refund Terms (30-day free trial recommended, 14-day refund window): https://codeclinic-eg.github.io/policies/
+- Contact: https://codeclinic-eg.github.io/contact/
+
+## Products & Pricing (EGP)
+1. **PS-Restaurant — برنامج إدارة محلات البلايستيشن والمطاعم**
+   - URL: https://codeclinic-eg.github.io/projects/ps-restaurant/
+   - Tiers: PlayStation Basic (5,000 EGP), PlayStation Pro (6,900 EGP), PlayStation Restaurant (9,000 EGP)
+   - Highlights: PlayStation room timers, multi-channel restaurant POS (Takeaway, Dine-in, Bar, Delivery), inventory & recipes, anti-theft staff auditing, Order Taker mobile waiter app, 30-day free trial.
+2. **Optics POS — برنامج إدارة محلات البصريات**
+   - URL: https://codeclinic-eg.github.io/projects/optics-pos/
+   - Price: 3,999 EGP
+   - Highlights: Patient medical/prescription history, wholesale & retail pricing, credit sales, instant inventory & Excel shortage export, dark mode.
+3. **Cafe POS — برنامج إدارة الكافيهات والكاشير**
+   - URL: https://codeclinic-eg.github.io/projects/cafe-pos/
+   - Price: 3,000 EGP
+   - Highlights: Raw-material recipes, staff performance points, low-stock alerts, customer credit tracking, separate customer/staff/manager POS modes.
+4. **Cards Store POS — برنامج إدارة متاجر بيع الكروت الرقمية**
+   - URL: https://codeclinic-eg.github.io/projects/cards-store/
+   - Price: 2,500 EGP
+   - Highlights: Digital & physical recharge card sales, bulk Excel import, profit & sales PDF reports, anti-theft tracking.
+
+## Contact & Delivery
+- Email: codeclinicstartup@gmail.com
+- Phone: +20 128 865 6950
+- Delivery: Online installation & activation via AnyDesk or TeamViewer.
+- Payment methods: Orange Cash, Vodafone Cash, Bank Transfer, PayPal, Western Union.
