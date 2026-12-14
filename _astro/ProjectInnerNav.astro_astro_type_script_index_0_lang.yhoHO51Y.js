@@ -1,0 +1,1 @@
+import{t as a}from"./analytics.D3hk8wEo.js";function e(){document.querySelectorAll(".inner-nav a.download").forEach(t=>{t.dataset.tracked!=="true"&&(t.dataset.tracked="true",t.addEventListener("click",()=>{a("trial_download",{product_name:document.title,link_url:t.href})}))})}e();document.addEventListener("astro:page-load",e);
