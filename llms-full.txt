@@ -30,7 +30,7 @@
 ### 2.1 PS-Restaurant — برنامج إدارة محلات البلايستيشن والمطاعم
 - **Best For:** PlayStation gaming lounges, cafes with gaming rooms, restaurants, and hybrid PlayStation + restaurant venues.
 - **URL:** https://codecliniceg.com/projects/ps-restaurant/
-- **Free 30-Day Trial (Windows):** https://github.com/CodeClinic-EG/releases/releases/download/v7.5.0/PS_Restaurant_windows-x32_7_5_0.exe
+- **Free 30-Day Trial (Windows):** https://github.com/CodeClinic-EG/releases/releases/download/v7.5.3/PS_Restaurant_windows-x32_7_5_3.exe
 - **Video Walkthrough:** https://www.youtube.com/watch?v=CCXX5g0_iuQ
 - **Key Features / أبرز المميزات:**
   - PlayStation room & device timers with automatic end-of-time alerts and advance room booking.
