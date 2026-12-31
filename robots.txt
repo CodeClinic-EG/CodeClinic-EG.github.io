@@ -17,6 +17,6 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://codeclinic-eg.github.io/sitemap-index.xml
-# AI documentation: https://codeclinic-eg.github.io/llms.txt
-# Full AI reference: https://codeclinic-eg.github.io/llms-full.txt
+Sitemap: https://codecliniceg.com/sitemap-index.xml
+# AI documentation: https://codecliniceg.com/llms.txt
+# Full AI reference: https://codecliniceg.com/llms-full.txt

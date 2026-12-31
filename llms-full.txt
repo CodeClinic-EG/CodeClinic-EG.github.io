@@ -7,7 +7,7 @@
 ## 1. Company Overview / نبذة عن الشركة
 - **Brand Name:** Code Clinic (Code Clinic EG / كود كلينك للحلول البرمجية)
 - **Founded:** 2019 (Egypt)
-- **Official Website:** https://codeclinic-eg.github.io/
+- **Official Website:** https://codecliniceg.com/
 - **Countries Served:** Egypt, Iraq, Jordan, Libya, Saudi Arabia, Oman (64+ active commercial businesses).
 - **Core Services / الخدمات:**
   - **Offline-First Desktop POS Systems (Windows 10 / 11):** Fast, reliable cashier, inventory, recipe management, and financial reporting software that works locally without requiring continuous internet.
@@ -16,7 +16,7 @@
 - **Payment Methods / طرق الدفع:** Orange Cash (أورنج كاش), Vodafone Cash (فودافون كاش), Bank Transfer (تحويل بنكي), PayPal, Western Union.
 - **Delivery & Activation / التسليم والتفعيل:** 100% online remote installation and activation via AnyDesk (https://anydesk.com/) or TeamViewer (https://www.teamviewer.com/) immediately after payment, backed by 24/7 technical support.
 - **Direct Contact / التواصل المباشر:**
-  - Email: codeclinicstartup@gmail.com
+  - Email: support@codecliniceg.com
   - Phone / WhatsApp: +20 120 018 9822
   - Facebook: https://www.facebook.com/CodeClinicEG/
   - Instagram: https://www.instagram.com/codecliniceg/
@@ -29,7 +29,7 @@
 
 ### 2.1 PS-Restaurant — برنامج إدارة محلات البلايستيشن والمطاعم
 - **Best For:** PlayStation gaming lounges, cafes with gaming rooms, restaurants, and hybrid PlayStation + restaurant venues.
-- **URL:** https://codeclinic-eg.github.io/projects/ps-restaurant/
+- **URL:** https://codecliniceg.com/projects/ps-restaurant/
 - **Free 30-Day Trial (Windows):** https://github.com/CodeClinic-EG/releases/releases/download/v7.5.0/PS_Restaurant_windows-x32_7_5_0.exe
 - **Video Walkthrough:** https://www.youtube.com/watch?v=CCXX5g0_iuQ
 - **Key Features / أبرز المميزات:**
@@ -53,7 +53,7 @@
 
 ### 2.2 Optics POS — برنامج إدارة محلات البصريات
 - **Best For:** Optical shops, eyewear retailers, and optometry clinics (wholesale & retail).
-- **URL:** https://codeclinic-eg.github.io/projects/optics-pos/
+- **URL:** https://codecliniceg.com/projects/optics-pos/
 - **Free Trial (Windows):** https://github.com/CodeClinic-EG/releases/releases/download/v1.0/Sunglasses_windows-x32.exe
 - **Video Walkthrough:** https://www.youtube.com/watch?v=WavSss-P8z0
 - **Price:** 3,999 EGP ($127.16) one-time
@@ -61,14 +61,14 @@
 
 ### 2.3 Cafe POS — برنامج إدارة الكافيهات والكاشير
 - **Best For:** Cafes, coffee shops, and quick-service beverage/snack venues.
-- **URL:** https://codeclinic-eg.github.io/projects/cafe-pos/
+- **URL:** https://codecliniceg.com/projects/cafe-pos/
 - **Free Trial (Windows):** https://github.com/CodeClinic-EG/releases/releases/download/v1.0/Cafe-POS_windows-x32.exe
 - **Price:** 3,000 EGP ($152.59) one-time
 - **Features:** Separate POS modes for customers, staff, and managers; per-customer PIN; employee target & points tracking; raw-material recipe manufacturing; low-stock alerts; customer credit management; expenses archive; unlimited products & staff; 24/7 support.
 
 ### 2.4 Cards Store POS — برنامج إدارة متاجر بيع الكروت الرقمية
 - **Best For:** Digital recharge card stores, telecom/gaming voucher shops, and online top-up resellers.
-- **URL:** https://codeclinic-eg.github.io/projects/cards-store/
+- **URL:** https://codecliniceg.com/projects/cards-store/
 - **Price:** 2,500 EGP ($127.16) one-time
 - **Features:** Digital & physical card POS, bulk card import from external Excel files, detailed PDF sales & profit reports, full transaction archive, discounts & receipt printing, anti-theft employee tracking, unlimited users, 24/7 support.
 
@@ -78,7 +78,7 @@
 - **Free Trial:** Code Clinic strongly recommends testing the **30-day free trial** before purchasing to ensure full fit with your business workflow.
 - **Refund Window:** 14 days from purchase date (subject to non-full usage, proper license deactivation, and license agreement compliance).
 - **Refund Amount:** 40% refunded (60% deducted) within the 14-day window.
-- **Full Policy URL:** https://codeclinic-eg.github.io/policies/
+- **Full Policy URL:** https://codecliniceg.com/policies/
 
 ---
 
@@ -86,7 +86,7 @@
 - **Q: Do Code Clinic POS programs work without internet? / هل تعمل برامج Code Clinic بدون إنترنت؟**
   A: Yes. All desktop POS systems run locally on Windows 10/11 without requiring an internet connection, with optional cloud sync and mobile Order Taker support.
 - **Q: How can I try the software before buying? / كيف أجرّب البرنامج قبل الشراء؟**
-  A: You can download the 30-day free trial directly from each product page on https://codeclinic-eg.github.io/projects/.
+  A: You can download the 30-day free trial directly from each product page on https://codecliniceg.com/projects/.
 - **Q: How is the software installed and activated? / كيف يتم تركيب وتفعيل البرنامج؟**
   A: Remote installation and activation are done online via AnyDesk or TeamViewer immediately after payment, with 24/7 technical support.
 - **Q: Are Code Clinic systems available outside Egypt? / هل البرامج متاحة خارج مصر؟**
